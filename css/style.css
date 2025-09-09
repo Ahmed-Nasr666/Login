@@ -1,0 +1,45 @@
+.content h1{
+    color: rgb(23, 162, 184);
+    font-family: "Titillium Web", sans-serif;
+}
+.content{
+    box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+}
+.form-control:focus{
+    box-shadow: 0px 0px 0px 0px;
+    background-color: rgb(36, 53, 63);
+    border-color: rgba(55, 137, 208, 0.477);
+    color: white !important;
+    
+}
+.form-control::placeholder{
+    color:rgb(180,176,162) !important;
+}
+.form-control{
+    background-color: rgb(36, 53, 63);
+    color: white !important;
+    border: 1px solid white;
+    border-radius: 5px;
+    font-size: 18px;
+}
+.content a{
+    text-decoration: none;
+    color: white;
+}
+.content a:hover{
+    text-decoration: underline;
+}
+.navbar{
+    box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+}
+.navbar .inp1{
+    font-size: 20px;
+    
+}
+.navbar .inp2{
+    text-decoration: none;
+    color:rgb(180,176,162);
+}
+.navbar button:hover a{
+    color: white;
+}
